@@ -34,7 +34,7 @@ Every tool below is engineered from scratch directly on **native Windows APIs** 
 | **[CorePulse](https://github.com/rodvay/CorePulse)** | Hardware & HUD | <code>~1.4&nbsp;MB</code> | Live CPU/GPU/RAM sensors, custom PWM fan curves & 32-bit Gaming HUD (`0px` flush + free drag) | [`v1.2.0`](https://github.com/rodvay/CorePulse/releases/latest) | [ZIP](https://github.com/rodvay/CorePulse/releases/latest) |
 | **[PortWatch](https://github.com/rodvay/PortWatch)** | Network & Firewall | <code>~105&nbsp;KB</code> | Live TCP/UDP port killer (30+ dev/proxy tags), `0px` Mini Speed HUD & 1-click reversible firewall | [`v1.0.3`](https://github.com/rodvay/PortWatch/releases/latest) | [EXE](https://github.com/rodvay/PortWatch/releases/latest) |
 | **[LumiBar](https://github.com/rodvay/LumiBar)** | Display & Power | <code>~86&nbsp;KB</code> | Hardware DDC/CI multi-monitor brightness & contrast, Warm Night Tint, Keep-Awake & Smart Idle sleep | [`v1.0.3`](https://github.com/rodvay/LumiBar/releases/latest) | [EXE](https://github.com/rodvay/LumiBar/releases/latest) |
-| **[IPLens](https://github.com/rodvay/IPLens)** | IP Forensics | <code>~138&nbsp;KB</code> | Zero-key 6-DB IP purity, RIPE BGP/RPKI, RDAP, Shodan CVEs, 14 DNSBLs, CN2 trace & native SOCKS5 proxy checkup | [`v1.0.0`](https://github.com/rodvay/IPLens/releases/latest) | [EXE](https://github.com/rodvay/IPLens/releases/latest) |
+| **[IPLens](https://github.com/rodvay/IPLens)** | IP Forensics | <code>~148&nbsp;KB</code> | Zero-key 7-DB IP purity, RIPE BGP/RPKI, RDAP, Shodan CVEs, 14 DNSBLs, CN2 trace & native SOCKS5 proxy checkup | [`v1.0.1`](https://github.com/rodvay/IPLens/releases/latest) | [EXE](https://github.com/rodvay/IPLens/releases/latest) |
 
 ---
 
