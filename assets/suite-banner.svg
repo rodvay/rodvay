@@ -58,7 +58,7 @@
   <!-- Pills -->
   <g transform="translate(236, 202)" font-family="Segoe UI, Microsoft YaHei UI, sans-serif" font-size="14" font-weight="700">
     <rect x="0" y="0" width="182" height="34" rx="8" fill="#162032" stroke="#34d399" stroke-opacity="0.7" stroke-width="1.2"/>
-    <text x="91" y="22" fill="#34d399" text-anchor="middle">ZeroBox + 6 Micro-Apps</text>
+    <text x="91" y="22" fill="#34d399" text-anchor="middle">ZeroBox + 7 Micro-Apps</text>
 
     <rect x="194" y="0" width="154" height="34" rx="8" fill="#162032" stroke="#38bdf8" stroke-opacity="0.7" stroke-width="1.2"/>
     <text x="271" y="22" fill="#38bdf8" text-anchor="middle">~50–230 KB Each</text>
