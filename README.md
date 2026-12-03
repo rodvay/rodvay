@@ -23,11 +23,11 @@ Every tool below is engineered from scratch directly on **native Windows APIs** 
 
 ## Native Zero-Bloat Windows Suite
 
-> **Want everything in one place?** Grab [**ZeroBox**](https://github.com/rodvay/ZeroBox) (`~83 KB`) — the official on-demand modular toolbox & unified system tray launcher that installs, SHA-256 verifies, updates, or removes any of the 7 tools below with 1 click!
+> **Want everything in one place?** Grab [**ZeroBox**](https://github.com/rodvay/ZeroBox) (`~83 KB`) — the official on-demand modular toolbox & unified system tray launcher that installs, SHA-256 verifies, updates, or removes any of the 8 tools below with 1 click!
 
 | Tool | Category | Size | What It Does | Latest | Download |
 | :--- | :--- | :---: | :--- | :---: | :---: |
-| **[ZeroBox](https://github.com/rodvay/ZeroBox)** | Modular Hub | <code>~83&nbsp;KB</code> | On-demand plugin launcher for all 7 tools, PE/ZIP + SHA-256 verified, 3-tier mirror failover & unified tray | [`v1.0.2`](https://github.com/rodvay/ZeroBox/releases/latest) | [EXE](https://github.com/rodvay/ZeroBox/releases/latest) |
+| **[ZeroBox](https://github.com/rodvay/ZeroBox)** | Modular Hub | <code>~83&nbsp;KB</code> | On-demand plugin launcher for all 8 tools, PE/ZIP + SHA-256 verified, 3-tier mirror failover & unified tray | [`v1.0.3`](https://github.com/rodvay/ZeroBox/releases/latest) | [EXE](https://github.com/rodvay/ZeroBox/releases/latest) |
 | **[PCUptime](https://github.com/rodvay/PCUptime)** | Diagnostics | <code>~86&nbsp;KB</code> | Real uptime, Fast Startup detection, BSOD crash & Sleep/Wake event timeline | [`v1.3.3`](https://github.com/rodvay/PCUptime/releases/latest) | [EXE](https://github.com/rodvay/PCUptime/releases/latest) |
 | **[SafeSweep](https://github.com/rodvay/SafeSweep)** | Maintenance | <code>~97&nbsp;KB</code> | Transparent 2-step system junk, browser cache & Windows Update cleaner with preview | [`v1.1.3`](https://github.com/rodvay/SafeSweep/releases/latest) | [EXE](https://github.com/rodvay/SafeSweep/releases/latest) |
 | **[WinForge](https://github.com/rodvay/WinForge)** | System Tweaks | <code>~277&nbsp;KB</code> | Reversible Windows 10/11 privacy/performance optimizer, AppX debloater & Winget manager | [`v2.0.5`](https://github.com/rodvay/WinForge/releases/latest) | [EXE](https://github.com/rodvay/WinForge/releases/latest) |
@@ -36,6 +36,7 @@ Every tool below is engineered from scratch directly on **native Windows APIs** 
 | **[LumiBar](https://github.com/rodvay/LumiBar)** | Display & Power | <code>~86&nbsp;KB</code> | Hardware DDC/CI multi-monitor brightness & contrast, Warm Night Tint, Keep-Awake & Smart Idle sleep | [`v1.0.3`](https://github.com/rodvay/LumiBar/releases/latest) | [EXE](https://github.com/rodvay/LumiBar/releases/latest) |
 | **[IPLens](https://github.com/rodvay/IPLens)** | IP Forensics | <code>~177&nbsp;KB</code> | Dual-stack IPv4/v6 IANA Genesis, 8-DB purity, BGP/RPKI, RDAP/WHOIS, live SSH/HTTP banners, 14 DNSBLs & SOCKS5 probe | [`v1.1.0`](https://github.com/rodvay/IPLens/releases/latest) | [EXE](https://github.com/rodvay/IPLens/releases/latest) · [Web](https://rodvay.github.io/IPLens-Web/) |
 | **[IPLens Web](https://github.com/rodvay/IPLens-Web)** | Online IP Suite | <code>0&nbsp;KB&nbsp;Install</code> | Pure-browser IPv4/v6 IANA Genesis, 5-way ChatGPT/Claude split-tunnel, 6-DB purity, 14 DoH DNSBLs & WebRTC leak | [`v1.2.0`](https://github.com/rodvay/IPLens-Web) | [Open Live](https://rodvay.github.io/IPLens-Web/) |
+| **[DropBeam](https://github.com/rodvay/DropBeam)** | QR LAN AirDrop | <code>~230&nbsp;KB</code> | Zero-install phone camera QR LAN file/folder transfer (`8 MB` slice auto-resume, streaming ZIP) & live clipboard | [`v1.0.0`](https://github.com/rodvay/DropBeam/releases/latest) | [EXE](https://github.com/rodvay/DropBeam/releases/latest) |
 
 ---
 
@@ -50,8 +51,8 @@ Every tool below is engineered from scratch directly on **native Windows APIs** 
 
 ### 简体中文速览 · Türkçe Özet
 
-- **中文：** 本主页收录 **ZeroBox 模块化工具箱**（按需插件式安装/更新/三级镜像容灾/统一托盘管理）以及 **7 款原生零臃肿 Windows 10/11 开源工具**（告别 Electron 内存占用与后台遥测）：涵盖系统运行/蓝屏诊断 (**PCUptime**)、透明垃圾清理 (**SafeSweep**)、可逆系统优化 (**WinForge**)、硬件监控与 32-bit 游戏顶栏 (**CorePulse**)、端口查杀与可逆防火墙 (**PortWatch**)、DDC/CI 硬件亮度调节与智能防休眠 (**LumiBar**)，以及免 Key IP 纯净度/BGP/Shodan/DNSBL/SOCKS5 全链路体检 (**IPLens**)。全部原生支持 **简体中文**，开源免费（MIT）。
-- **Türkçe:** Bu profilde **ZeroBox Modüler Araç Kutusu** ile Windows 10/11 için kurulumsuz, telemetrisiz **7 adet açık kaynak yerel Windows aracı** yer alır: **PCUptime**, **SafeSweep**, **WinForge**, **CorePulse**, **PortWatch**, **LumiBar** ve **IPLens**. Tamamı yerleşik **Türkçe** dil desteği ve MIT lisansı ile gelir.
+- **中文：** 本主页收录 **ZeroBox 模块化工具箱**（按需插件式安装/更新/三级镜像容灾/统一托盘管理）以及 **8 款原生零臃肿 Windows 10/11 开源工具**（告别 Electron 内存占用与后台遥测）：涵盖系统运行/蓝屏诊断 (**PCUptime**)、透明垃圾清理 (**SafeSweep**)、可逆系统优化 (**WinForge**)、硬件监控与 32-bit 游戏顶栏 (**CorePulse**)、端口查杀与可逆防火墙 (**PortWatch**)、DDC/CI 硬件亮度调节与智能防休眠 (**LumiBar**)、免 Key IP 全链路体检 (**IPLens**)，以及手机免装 App 扫码局域网空投与实时剪贴板桥 (**DropBeam**)。全部原生支持 **简体中文**，开源免费（MIT）。
+- **Türkçe:** Bu profilde **ZeroBox Modüler Araç Kutusu** ile Windows 10/11 için kurulumsuz, telemetrisiz **8 adet açık kaynak yerel Windows aracı** yer alır: **PCUptime**, **SafeSweep**, **WinForge**, **CorePulse**, **PortWatch**, **LumiBar**, **IPLens** ve **DropBeam**. Tamamı yerleşik **Türkçe** dil desteği ve MIT lisansı ile gelir.
 
 ---
 
